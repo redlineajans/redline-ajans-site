@@ -1,9 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://redlineajans.net/</loc>
-    <lastmod>2026-11-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <image:image><image:loc>https://redlineajans.net/assets/redline-logo.jpeg</image:loc><image:title>Red Line Ajans logosu</image:title></image:image>
+    <image:image><image:loc>https://redlineajans.net/assets/tanchat-logo.png</image:loc><image:title>TanChat-Tanstar uygulama logosu</image:title></image:image>
+    <image:image><image:loc>https://redlineajans.net/assets/linky-logo.jpg</image:loc><image:title>Linky AI-Linky Real uygulama logosu</image:title></image:image>
+    <image:image><image:loc>https://redlineajans.net/assets/timo-logo.png</image:loc><image:title>Timo uygulama logosu</image:title></image:image>
+    <image:image><image:loc>https://redlineajans.net/assets/layla-logo.webp</image:loc><image:title>Layla-Nivi uygulama logosu</image:title></image:image>
+    <image:image><image:loc>https://redlineajans.net/assets/sohbi-logo.png</image:loc><image:title>Sohbi uygulama logosu</image:title></image:image>
+    <image:image><image:loc>https://redlineajans.net/assets/simi-logo.webp</image:loc><image:title>Simi uygulama logosu</image:title></image:image>
   </url>
+  <url><loc>https://redlineajans.net/kullanim-kosullari.html</loc></url>
+  <url><loc>https://redlineajans.net/kvkk.html</loc></url>
 </urlset>
